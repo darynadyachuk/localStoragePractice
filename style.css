@@ -1,0 +1,17 @@
+body{
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main{
+display: flex;
+flex-direction: column;
+    align-items: center;
+    background-color: rgb(236, 221, 203);
+    width: 30rem;
+    height: 30rem;
+    padding: 1rem;
+    border-radius: 1rem;
+}
